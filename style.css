@@ -1,0 +1,262 @@
+/* General Layout */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Roboto, sans-serif;
+}
+
+body {
+    background-color: #f0f4f2;
+    color: #2d3436;
+    line-height: 1.6;
+}
+
+/* Navbar & Header */
+header {
+    background: #164733;
+    color: #ffffff;
+    padding: 25px 10px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+#digitalClock {
+    font-size: 1.5rem;
+    font-family: 'Courier New', Courier, monospace;
+    color: #74c69d;
+    margin: 10px 0;
+    text-shadow: 0 0 5px rgba(116, 198, 157, 0.5);
+}
+
+nav { margin-top: 20px; }
+
+nav a {
+    color: #d8f3dc;
+    text-decoration: none;
+    padding: 8px 15px;
+    margin: 0 5px;
+    border-radius: 5px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+nav a:hover, nav a.active {
+    background: #2d6a4f;
+    color: #ffffff;
+}
+
+/* Login Page Styling */
+.login-page {
+    background: linear-gradient(135deg, #1b4332 0%, #081c15 100%);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-card {
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 20px;
+    width: 380px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+    text-align: center;
+}
+
+.login-card h2 { color: #1b4332; margin-bottom: 20px; }
+
+.login-card input {
+    width: 100%;
+    padding: 12px;
+    margin: 12px 0;
+    border: 2px solid #e0e0e0;
+    border-radius: 10px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.login-card input:focus { border-color: #2d6a4f; }
+
+.login-card button {
+    width: 100%;
+    padding: 12px;
+    background: #2d6a4f;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+/* Containers */
+.container {
+    max-width: 850px;
+    margin: 40px auto;
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+/* Carbon Calculator Section */
+.calculator-card {
+    background: #f8faf9;
+    border: 1px solid #c2dfc6;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.calculator-card h3 { color: #1b4332; margin-bottom: 20px; }
+
+#bill {
+    padding: 12px;
+    width: 250px;
+    border: 2px solid #b7e4c7;
+    border-radius: 8px;
+    outline: none;
+    font-size: 1rem;
+}
+
+#calcBtn {
+    background: #2d6a4f;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-left: 10px;
+}
+
+#result {
+    margin-top: 25px;
+    padding: 20px;
+    background: #d8f3dc;
+    color: #1b4332;
+    border-radius: 10px;
+    font-weight: bold;
+    border-left: 5px solid #2d6a4f;
+    display: none;
+}
+
+/* Tasks Section */
+.input-group {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+#taskInput {
+    flex: 1;
+    padding: 12px;
+    border: 2px solid #d8f3dc;
+    border-radius: 8px;
+    outline: none;
+}
+
+#addBtn {
+    background: #40916c;
+    color: white;
+    border: none;
+    padding: 0 25px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#taskList li {
+    list-style: none;
+    background: #f1f8f5;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    border-left: 5px solid #79a88e;
+    font-weight: 500;
+}
+
+/* Tips Page - Eco Image Section */
+.image-toggle-section {
+    text-align: center;
+    padding: 20px 0;
+}
+
+#ecoImage {
+    width: 100%;
+    max-width: 500px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin-bottom: 25px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+    border: 8px solid #ffffff;
+    transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.controls button {
+    padding: 12px 25px;
+    margin: 0 10px;
+    border: none;
+    border-radius: 30px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#btnPolluted { background: #a11818; color: white; }
+#btnGreen { background: #136635; color: white; }
+
+/* BOM/DOM Dynamic Classes */
+.warning-border { border-color: #a11818 !important; filter: grayscale(50%); }
+.active-green { border-color: #136635 !important; transform: scale(1.03); }
+
+/* Tips List */
+.tips-list { margin-top: 30px; }
+.tips-list li {
+    margin: 15px 0;
+    padding: 15px;
+    background: #f9f9f9;
+    border-radius: 10px;
+    border-right: 4px solid #1b4332;
+    list-style: none;
+}
+
+.back-btn {
+    float: right;
+    background: #52b788;
+    color: white;
+    border: none;
+    padding: 5px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Carbon Gauge Style */
+.gauge-container {
+    width: 100%;
+    height: 20px;
+    background-color: #e0e0e0;
+    border-radius: 10px;
+    margin: 20px 0;
+    overflow: hidden;
+    display: none; /* هيظهر بس لما نحسب */
+}
+
+#gaugeBar {
+    height: 100%;
+    width: 0%;
+    transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.status-text {
+    font-weight: bold;
+    margin-top: 10px;
+    font-size: 1.1rem;
+}
+
+/* Gauge Colors */
+.bg-safe { background-color: #2eab62 !important; }   
+.bg-warning { background-color: #e1b609 !important; } 
+.bg-danger { background-color: #c73524 !important; }  

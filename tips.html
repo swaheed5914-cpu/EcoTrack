@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>EcoTrack - Tips</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Environment Tips</h1>
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="tips.html" class="active">Tips</a>
+            <a href="tasks.html">Tasks</a>
+            <button onclick="goBack()" class="back-btn">← Back</button>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="image-toggle-section">
+            <h2>Observe the Change</h2>
+            <img id="ecoImage" src="green-.jpg" alt="Environment Status">
+            <div class="controls">
+                <button id="btnPolluted">Polluted View</button>
+                <button id="btnGreen">Clean View</button>
+            </div>
+        </section>
+
+        <section class="tips-list">
+            <h3>Quick Eco Tips</h3>
+            <ul>
+                <li>Stop using plastic bags.</li>
+                <li>Save electricity during peak hours.</li>
+                <li>Recycle paper and glass.</li>
+            </ul>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

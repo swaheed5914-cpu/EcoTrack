@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>EcoTrack - Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>EcoTrack</h1>
+        <div id="digitalClock">00:00:00</div>
+        <nav>
+            <a href="home.html" class="active">Home</a>
+            <a href="tips.html">Tips</a>
+            <a href="tasks.html">Tasks</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="welcome-section">
+            <h2 id="welcomeText">Welcome, Guardian of Earth!</h2>
+            <p>Check your carbon footprint today.</p>
+        </section>
+             
+        <section class="calculator-card">
+            <h3>Carbon Impact Calculator</h3>
+         <input type="number" id="bill" placeholder="Enter electricity bill ($)">
+         <button id="calcBtn">Calculate Now</button>
+    
+    
+         <div class="gauge-container">
+         <div id="gaugeBar"></div>
+         </div>
+
+         <div id="result"></div>
+         </section>
+        
+        
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
